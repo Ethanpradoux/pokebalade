@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>PokéBalade — Sauvegarde</title>
+  <link rel="stylesheet" href="backup.css">
+</head>
+<body>
+  <main>
+    <h1>Ta sauvegarde</h1>
+
+    <section>
+      <h2>Exporter</h2>
+      <p>Télécharge un fichier avec ton Pokédex, ton équipe, tes baies et tes succès. Garde-le en lieu sûr.</p>
+      <button id="export">Télécharger ma sauvegarde</button>
+    </section>
+
+    <section>
+      <h2>Importer</h2>
+      <p>Reprends une sauvegarde exportée. <strong>Elle remplace ta progression actuelle.</strong></p>
+      <input type="file" id="file" accept=".json,application/json">
+    </section>
+
+    <p id="status" role="status"></p>
+  </main>
+  <script src="backup.js"></script>
+</body>
+</html>
